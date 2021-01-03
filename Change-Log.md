@@ -1,3 +1,6 @@
+### Version 3.3.2
+- Fixing UI symmetricity on API below 17.
+
 ### Version 3.3.1
 - Ability to specify only from date initially when picking range.
 
