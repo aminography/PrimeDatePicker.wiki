@@ -1,3 +1,6 @@
+### Version 3.4.0
+- Automatically selects picking end-day when the start-day of range gets picked.
+
 ### Version 3.3.2
 - Fixing UI symmetricity on API below 17.
 
