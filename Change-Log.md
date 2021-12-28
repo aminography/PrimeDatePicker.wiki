@@ -1,3 +1,6 @@
+### Version 3.5.0
+- Migrated to MavenCentral.
+
 ### Version 3.4.0
 - Automatically selects picking end-day when the start-day of range gets picked.
 
